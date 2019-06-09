@@ -1,4 +1,4 @@
-**## **Features that can (will need to) wait until the next sprint: ****
+## Features that can (will need to) wait until the next sprint:
 
 ***
 
